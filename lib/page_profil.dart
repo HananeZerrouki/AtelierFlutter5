@@ -23,7 +23,7 @@ class PageProfil extends StatelessWidget {
 ElevatedButton(onPressed:(){
                 Navigator.pop(context);
               },
-              child:Text("Retour a page d'Infos"),
+              child:Text("Retour a  la page d'Infos"),
               ),
             ],
           ),
