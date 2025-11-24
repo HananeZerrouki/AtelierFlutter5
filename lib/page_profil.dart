@@ -19,6 +19,12 @@ class PageProfil extends StatelessWidget {
               },
               child:Text("Retour a l'accueil"),
               ),
+               SizedBox(height: 20),
+ElevatedButton(onPressed:(){
+                Navigator.pop(context);
+              },
+              child:Text("Retour a page d'Infos"),
+              ),
             ],
           ),
       ),
