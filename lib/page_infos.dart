@@ -12,7 +12,7 @@ class PageInfos extends StatelessWidget {
           child:Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              Text("Bienvenue sur la page Infos !"),
+              Text("Bienvenue sur votre page Infos !"),
               ElevatedButton(onPressed:(){
                 Navigator.pop(context);
               },
