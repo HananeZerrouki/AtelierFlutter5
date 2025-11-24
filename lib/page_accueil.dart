@@ -11,7 +11,7 @@ class PageAccueil extends StatelessWidget {
     child:Column(
       mainAxisAlignment:MainAxisAlignment.center,
       children: [
-        Text("Bienvenue sur la page d'accueil !"),
+        Text("Bienvenue sur votre page d'accueil !"),
         SizedBox(height: 20),
         ElevatedButton(onPressed:(){
           Navigator.push(
