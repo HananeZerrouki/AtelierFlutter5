@@ -28,7 +28,7 @@ ElevatedButton(onPressed:(){
             MaterialPageRoute(builder:(context)=> PageProfil()),
             );
         },
-        child: Text("Allez a la page Profil"),),
+        child: Text("Allez a votre page Profil"),),
       ],
     ) ,
     ),      
